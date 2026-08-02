@@ -1,6 +1,6 @@
 cask "codogotchi" do
-  version "3.0.2"
-  sha256 "209bc7f7e5fc7759d5bc71164ec71f4172db2797bc9a3908a365127fce2f65c0"
+  version "3.0.3"
+  sha256 "36333372789657b5ac8bf2f9bbe94e72a08b96b4eb8d21204ac490d5c56ee7bc"
 
   url "https://github.com/cesarnml/codogotchi/releases/download/v#{version}/Codogotchi.dmg",
       verified: "github.com/cesarnml/codogotchi/"
