@@ -6,6 +6,7 @@ Homebrew tap for [Codogotchi](https://codogotchi.app) — a free menubar pet tha
 
 ```sh
 brew tap cesarnml/codogotchi
+brew trust cesarnml/codogotchi
 brew install --cask codogotchi
 ```
 
